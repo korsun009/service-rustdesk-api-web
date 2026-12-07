@@ -1,0 +1,11 @@
+*
+!Dockerfile.e03
+!package.json
+!package-lock.json
+!index.html
+!vite.config.js
+!.env.production
+!src/
+!src/**
+!public/
+!public/**
