@@ -686,12 +686,31 @@
   "BookAliases": {"One": "Aliases in address books"},
   "LinkedDevice": {"One": "Linked device"},
   "UnlinkedContact": {"One": "Standalone contact"},
-  "SessionSettings": {"One": "Session settings"},
-  "SessionConfigUnavailable": {"One": "Session configuration is unavailable. Reload or update the backend."},
-  "SessionConfigEnv": {"One": "The session lifetime is managed by an environment variable. This file setting is read-only."},
-  "SessionConfigReadOnly": {"One": "The configuration is read-only. The deployment administrator must grant write access before saving."},
-  "SessionLifetime": {"One": "Session lifetime"},
-  "SessionConfigHelp": {"One": "Changes only app.token-expire in the existing configuration. For example, 720h is 30 days, 168h is seven days; h, m and s are supported."},
-  "SessionEffective": {"One": "Effective lifetime"},
-  "SessionChangeHelp": {"One": "The new value applies to new and renewed sessions. Automatic renewal happens in the last third of the lifetime. Existing expired or manually revoked sessions stay invalid; manual revocation is available under Login tokens."}
+  "WarningInfo": { "One": "Warnings" },
+  "TeamModeOnly": { "One": "This page is only available when team mode is enabled" },
+  "DuplicateAliasTip": { "One": "{count} devices share an alias with another device, please check whether unique aliases are needed." },
+  "SessionSettings": {
+    "One": "Session settings"
+  },
+  "SessionConfigUnavailable": {
+    "One": "Session configuration is unavailable. Reload or update the backend."
+  },
+  "SessionConfigEnv": {
+    "One": "The session lifetime is managed by an environment variable. This file setting is read-only."
+  },
+  "SessionConfigReadOnly": {
+    "One": "The configuration is read-only. The deployment administrator must grant write access before saving."
+  },
+  "SessionLifetime": {
+    "One": "Session lifetime"
+  },
+  "SessionConfigHelp": {
+    "One": "Changes only app.token-expire in the existing configuration. For example, 720h is 30 days, 168h is seven days; h, m and s are supported."
+  },
+  "SessionEffective": {
+    "One": "Effective lifetime"
+  },
+  "SessionChangeHelp": {
+    "One": "The new value applies to new and renewed sessions. Automatic renewal happens in the last third of the lifetime. Existing expired or manually revoked sessions stay invalid; manual revocation is available under Login tokens."
+  }
 }

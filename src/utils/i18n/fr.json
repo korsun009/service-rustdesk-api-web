@@ -478,6 +478,9 @@
   "Email": {
     "One": "E-mail"
   },
+  "MyDevices": {
+    "One": "Mes appareils"
+  },
   "MyPeer": {
     "One": "Mon appareil"
   },
@@ -677,18 +680,37 @@
   "InvalidParam": { "One": "Paramètre invalide : {param}" },
   "ShowTabs": { "One": "Afficher les onglets" },
   "HideTabs": { "One": "Masquer les onglets" },
-  "ConnectionAddress": {"One": "Connection address"},
-  "ConnectionAddressHelp": {"One": "Used when adding new book entries. Existing book addresses are kept. Leave empty to use the RustDesk ID."},
-  "CopyToBooksHelp": {"One": "Adds entries to the selected books and keeps existing entries. Each book can have its own address and alias."},
-  "BookAliases": {"One": "Aliases in address books"},
-  "LinkedDevice": {"One": "Linked device"},
-  "UnlinkedContact": {"One": "Standalone contact"},
-  "SessionSettings": {"One": "Session settings"},
-  "SessionConfigUnavailable": {"One": "Session configuration is unavailable. Reload or update the backend."},
-  "SessionConfigEnv": {"One": "The session lifetime is managed by an environment variable. This file setting is read-only."},
-  "SessionConfigReadOnly": {"One": "The configuration is read-only. The deployment administrator must grant write access before saving."},
-  "SessionLifetime": {"One": "Session lifetime"},
-  "SessionConfigHelp": {"One": "Changes only app.token-expire in the existing configuration. For example, 720h is 30 days, 168h is seven days; h, m and s are supported."},
-  "SessionEffective": {"One": "Effective lifetime"},
-  "SessionChangeHelp": {"One": "The new value applies to new and renewed sessions. Automatic renewal happens in the last third of the lifetime. Existing expired or manually revoked sessions stay invalid; manual revocation is available under Login tokens."}
+  "ConnectionAddress": { "One": "Adresse de connexion" },
+  "ConnectionAddressHelp": { "One": "Utilisée lors de l'ajout de nouvelles entrées au carnet. Les adresses des entrées existantes sont conservées. Laissez vide pour utiliser l'ID RustDesk." },
+  "CopyToBooksHelp": { "One": "Ajoute des entrées aux carnets sélectionnés tout en conservant les entrées existantes. Chaque carnet peut avoir sa propre adresse et son propre alias." },
+  "BookAliases": { "One": "Alias dans les carnets" },
+  "LinkedDevice": { "One": "Appareil lié" },
+  "UnlinkedContact": { "One": "Contact indépendant" },
+  "WarningInfo": { "One": "Avertissements" },
+  "TeamModeOnly": { "One": "Cette page n'est disponible que lorsque le mode équipe est activé" },
+  "DuplicateAliasTip": { "One": "{count} appareils partagent un alias avec un autre appareil, veuillez vérifier si des alias uniques sont nécessaires." },
+  "SessionSettings": {
+    "One": "Session settings"
+  },
+  "SessionConfigUnavailable": {
+    "One": "Session configuration is unavailable. Reload or update the backend."
+  },
+  "SessionConfigEnv": {
+    "One": "The session lifetime is managed by an environment variable. This file setting is read-only."
+  },
+  "SessionConfigReadOnly": {
+    "One": "The configuration is read-only. The deployment administrator must grant write access before saving."
+  },
+  "SessionLifetime": {
+    "One": "Session lifetime"
+  },
+  "SessionConfigHelp": {
+    "One": "Changes only app.token-expire in the existing configuration. For example, 720h is 30 days, 168h is seven days; h, m and s are supported."
+  },
+  "SessionEffective": {
+    "One": "Effective lifetime"
+  },
+  "SessionChangeHelp": {
+    "One": "The new value applies to new and renewed sessions. Automatic renewal happens in the last third of the lifetime. Existing expired or manually revoked sessions stay invalid; manual revocation is available under Login tokens."
+  }
 }
